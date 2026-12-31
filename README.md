@@ -4,6 +4,8 @@
 
 **Tech Stack:** Python · DuckDB · SQL · Parquet · GitHub Actions · Open-Meteo API
 
+**Live Dashboard:** [indo-airquality-weather.streamlit.app](https://indo-airquality-weather.streamlit.app/)
+
 Automated end-to-end ELT data pipeline that ingests daily hourly weather and air quality metrics for 5 Indonesian cities (**Magelang, Yogyakarta, Semarang, Jakarta, and Surabaya**), processes them through a **Medallion Architecture (`Bronze → Silver → Gold`)** using pure **DuckDB SQL**, validates output with **16 automated data quality checks**, and runs on a daily cloud schedule via **GitHub Actions**.
 
 ---
