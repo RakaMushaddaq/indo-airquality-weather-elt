@@ -2,3 +2,6 @@
 __pycache__/
 .env
 *.tmp.json
+
+data/gold/*.duckdb
+data/gold/*.duckdb.wal
