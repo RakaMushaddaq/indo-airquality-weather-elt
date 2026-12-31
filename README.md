@@ -97,4 +97,4 @@ python src/validate.py
 - [x] **Stage 1:** Open-Meteo ingestion into Bronze (JSON) and Silver (Parquet)
 - [x] **Stage 2:** DuckDB SQL modeling (Staging & Gold marts) and 16 automated data quality checks
 - [x] **Stage 3:** Daily cloud automation with GitHub Actions and live status badge
-- [ ] **Stage 4:** Public interactive dashboard with Streamlit Community Cloud
+- [x] **Stage 4:** Public interactive dashboard with Streamlit Community Cloud
